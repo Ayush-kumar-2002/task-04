@@ -1,6 +1,6 @@
 # Task 4: Online Bookstore (PHP & MySQL)
-**Developer:** Sandeep Kumar | **College:** Government Engineering College, Siwan  
-**Email:** sandeepk572y@gmail.com | **GitHub:** https://github.com/dev-sandeepk/ | **LinkedIn:** https://www.linkedin.com/in/sandeep-kumar-24673036a/
+**Developer:** Ayush Kumar | **College:** Government Engineering College, Siwan  
+**Email:** ayushraj62051@gmail.com | **GitHub:** https://github.com/Ayush-kumar-2002/task-05/ | **LinkedIn:** https://www.linkedin.com/in/ayush62051/
 
 Import `database.sql` in phpMyAdmin and open `http://localhost/task-4-online-bookstore/`.  
-Default Admin: `sandeepk572y@gmail.com` / `password123`
+Default Admin: `ayushraj62051@gmail.com` / `password123`

@@ -48,14 +48,14 @@ $cats = mysqli_query($conn, 'SELECT DISTINCT category FROM books');
 <html lang="en">
 <head>
   <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Online Bookstore | Sandeep Kumar</title>
+  <title>Online Bookstore | Ayush Kumar</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body class="d-flex flex-column min-vh-100">
 <nav class="navbar navbar-dark navbar-custom">
   <div class="container">
-    <a class="navbar-brand fw-semibold" href="index.php">BookStore | Sandeep Kumar</a>
+    <a class="navbar-brand fw-semibold" href="index.php">BookStore | Ayush Kumar</a>
     <div class="d-flex gap-2">
       <?php if (isset($_SESSION['uid'])): ?>
         <a href="dashboard.php" class="btn btn-outline-light btn-sm">Dashboard</a>
@@ -116,10 +116,10 @@ $cats = mysqli_query($conn, 'SELECT DISTINCT category FROM books');
 </main>
 
 <footer class="footer-custom py-3 text-center small mt-auto">
-  Sandeep Kumar &bull; Government Engineering College, Siwan &bull;
-  <a href="mailto:sandeepk572y@gmail.com">Email</a> &bull;
-  <a href="https://github.com/dev-sandeepk/" target="_blank">GitHub</a> &bull;
-  <a href="https://www.linkedin.com/in/sandeep-kumar-24673036a/" target="_blank">LinkedIn</a>
+  Ayush Kumar &bull; Government Engineering College, Siwan &bull;
+  <a href="mailto:ayushraj62051@gmail.com">Email</a> &bull;
+  <a href="https://github.com/Ayush-kumar-2002/task-05/" target="_blank">GitHub</a> &bull;
+  <a href="https://www.linkedin.com/in/ayush62051/" target="_blank">LinkedIn</a>
 </footer>
 </body>
 </html>

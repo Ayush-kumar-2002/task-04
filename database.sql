@@ -34,9 +34,9 @@ CREATE TABLE orders (
     FOREIGN KEY (book_id) REFERENCES books(id) ON DELETE CASCADE
 );
 
--- Default Admin (sandeepk572y@gmail.com / password123)
+-- Default Admin (ayushraj62051@gmail.com / password123)
 INSERT INTO users (full_name, email, password, role)
-VALUES ('Sandeep Kumar', 'sandeepk572y@gmail.com', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'admin');
+VALUES ('Ayush Kumar', 'ayushraj62051@gmail.com', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'admin');
 
 -- Sample Books
 INSERT INTO books (title, author, category, price, stock) VALUES
